@@ -36,6 +36,6 @@ Youtoob is a Youtube clone (who would have guessed?) that allows users to upload
 * Everyone can see amount of upvotes/downvotes a comment has
 
 ### Channels and subscriptions
-* Logged in users can create a channel 
+* Users are given a channel once signed up.
 * Logged in users can subscribe to any number of channels
 * Everyone can view a channel page.
