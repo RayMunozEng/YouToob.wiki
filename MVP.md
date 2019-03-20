@@ -16,7 +16,7 @@ Youtoob is a Youtube clone that allows users to upload videos, search for video 
 * Logged in users are able to like and dislike videos
 * The likes and dislikes are displayed on the video's page
 
-### 5. Comments (4/2/2019, 2 day)
+### 5. Comments (4/2/2019, 2 days)
 * Logged in users can comment on a video
 * Logged in users can delete their own comment
 * Anyone can see comments on a video
@@ -25,6 +25,7 @@ Youtoob is a Youtube clone that allows users to upload videos, search for video 
 * Anyone can search for a video by name
 
 ### 7. Production README (04/5/2019, 0.5 days)
+
 
 ## Bonus 
 
