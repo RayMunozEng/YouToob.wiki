@@ -1,5 +1,6 @@
 # MVP List
-Youtoob is a Youtube clone (who would have guessed?) that allows users to upload videos 
+Youtoob is a Youtube clone that allows users to upload videos, search for video uploaded by other users, and interact with video through likes/dislikes and comments.
+
 ### 1. Hosting on Heroku (03/26/2019)
 
 ### 2. New account creation, login, and guest/demo login (03/28/2019, 2 days)
