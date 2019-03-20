@@ -39,4 +39,4 @@ Youtoob is a Youtube clone that allows users to upload videos, search for video 
 ### Channels and subscriptions
 * Users are given a channel once signed up.
 * Logged in users can subscribe to any number of channels
-* Everyone can view a channel page.
+* Everyone can view a channel page
