@@ -78,6 +78,18 @@
 * `user_id` references `users`
 * index on `user_id`
 
+## `subscriptions`
+|column name|data type|details|
+| --- | --- | --- |
+|`id`|integer|not null, primary_key|
+|`subscriber_id`|integer|not null, indexed, foreign key|
+|`channel_id`|integer|not null, indexed, foreign key|
+|`created_at`|datetime|not null|
+|`updated_at`|datetime|not null|
+* `subscriber_id` references `users`
+* `channel_id` references `channels`
+* index on `[:subscriber_id, :channel_id], unique: true`
+
 
 
 
