@@ -22,7 +22,7 @@
 |`channel_id`|integer|not null, indexed, foreign key|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
-* `channel_id` references `channels`
+* `channel_id` references `channels` (`uploader_id` references `users` if channels not implemented)
 * index on `channel_id`
 
 ## `likes`
@@ -47,10 +47,13 @@
 |`id`|integer|not null, primary_key|
 |`body`|string|not null|
 |`author_id`|integer|not null, indexed, foreign key|
+|`video_id`|integer|not null, indexed, foreign key|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 * `author_id` references `users`
+* `video_id` references `videos`
 * index on `author_id`
+* index on `video_id`
 
 # Bonus Features
 ## `views`
