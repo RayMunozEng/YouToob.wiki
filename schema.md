@@ -1,42 +1,84 @@
-## users
+## `users`
 |column name|data type|details|
 | --- | --- | --- |
-|id|integer|not null, primary_key|
-|username|string|not null, indexed|
-|email|string|not null, indexed, unique|
-|password_digest|string|not null|
-|session_token|string|not null, indexed, unique|
-|created_at|datetime|not null|
-|updated_at|datetime|not null|
+|`id`|integer|not null, primary_key|
+|`username`|string|not null, indexed, unique|
+|`email`|string|not null, indexed, unique|
+|`profile_img_url`|string|optional|
+|`password_digest`|string|not null|
+|`session_token`|string|not null, indexed, unique|
+|`created_at`|datetime|not null|
+|`updated_at`|datetime|not null|
+* index on `username, unique: true` (unique if channel not implemented)
+* index on `email, unique: true`
+* index on `session_token, unique: true`
 
-## videos
+## `videos`
 |column name|data type|details|
 | --- | --- | --- |
-|id|integer|not null, primary_key|
-|title|string|not null, indexed|
-|description|text|optional|
-|channel_id|integer|not null, indexed, foreign key|
-|created_at|datetime|not null|
-|updated_at|datetime|not null|
+|`id`|integer|not null, primary_key|
+|`title`|string|not null|
+|`description`|text|optional|
+|`channel_id`|integer|not null, indexed, foreign key|
+|`created_at`|datetime|not null|
+|`updated_at`|datetime|not null|
+* `channel_id` references `channels`
+* index on `channel_id`
 
-## likes
+## `likes`
 |column name|data type|details|
 | --- | --- | --- |
-|id|integer|not null, primary_key|
-|liked?|boolean|not null|
-|liker_id|integer|not null, indexed, foreign key|
-|video_id|integer|not null, indexed, foreign key|
-|created_at|datetime|not null|
-|updated_at|datetime|not null|
+|`id`|integer|not null, primary_key|
+|`liked?`|boolean|not null|
+|`user_id`|integer|not null, indexed, foreign key|
+|`video_id`|integer|not null, indexed, foreign key|
+|`created_at`|datetime|not null|
+|`updated_at`|datetime|not null|
+* `user_id` references `users`
+* `video_id` references `videos`
+* index on `[:video_id, :user_id], unique: true`
+* index on `user_id`
 
 
-## comments
+
+## `comments`
 |column name|data type|details|
 | --- | --- | --- |
-|id|integer|not null, primary_key|
-|body|string|not null|
-|author_id|integer|not null, indexed, foreign key|
-|created_at|datetime|not null|
-|updated_at|datetime|not null|
+|`id`|integer|not null, primary_key|
+|`body`|string|not null|
+|`author_id`|integer|not null, indexed, foreign key|
+|`created_at`|datetime|not null|
+|`updated_at`|datetime|not null|
+* `author_id` references `users`
+* index on `author_id`
+
+# Bonus Features
+## `views`
+|column name|data type|details|
+| --- | --- | --- |
+|`id`|integer|not null, primary_key|
+|`viewer_id`|integer|not null, indexed, foreign key|
+|`video_id`|integer|not null, indexed, foreign key|
+|`created_at`|datetime|not null|
+|`updated_at`|datetime|not null|
+* `viewer_id` references `users`
+* `video_id` references `videos`
+* index on `viewer_id`
+* index on `video_id`
+
+## `channels`
+|column name|data type|details|
+| --- | --- | --- |
+|`id`|integer|not null, primary_key|
+|`name`|string|not null, indexed, unique|
+|`user_id`|integer|not null, indexed, foreign key|
+|`created_at`|datetime|not null|
+|`updated_at`|datetime|not null|
+* index on `name, unique: true`
+* `user_id` references `users`
+* index on `user_id`
+
+
+
 
 
