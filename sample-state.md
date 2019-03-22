@@ -1,20 +1,5 @@
 ```{
   entities: {
-    users: {
-      1: {
-        id: 1,
-        username: "Bob Smith",
-        uploadedVideoIds: [1, 3],
-        likedVideoIds: [4],
-        profileImgUrl: "https://www.imagesite.com/image.png"
-      },
-      2: {
-        id: 2,
-        username: "John Doe",
-        likedVideoIds: [1,3],
-        authoredCommentIds: [4]
-      },
-    },
     videos: {
       9: {
         id: 9,
@@ -23,7 +8,7 @@
         views: 1,234,592
         createAt: "2019-3-15"
         uploaderId: [1]
-        commentIds: [14,4]
+        commentIds: [4, 14]
         likes: 14903
         dislikes: 452
         url: "https://sampleurl/2348209"
@@ -39,6 +24,22 @@
         dislikes: 3
         url: "https://sampleurl/9287"
       }
+    users: {
+      1: {
+        id: 1,
+        username: "Bob Smith",
+        uploadedVideoIds: [1, 3],
+        likedVideoIds: [4],
+        subscribedChannelIds: [2,5,7]
+        profileImgUrl: "https://www.imagesite.com/image.png"
+      },
+      2: {
+        id: 2,
+        username: "John Doe",
+        likedVideoIds: [1,3],
+        authoredCommentIds: [4]
+      },
+    },
     comments: {
       4: {
         id: 11,
