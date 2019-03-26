@@ -19,11 +19,11 @@
 |`id`|integer|not null, primary_key|
 |`title`|string|not null|
 |`description`|text|optional|
-|`channel_id`|integer|not null, indexed, foreign key|
+|`uploader_id`|integer|not null, indexed, foreign key|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
-* `channel_id` references `channels` (`uploader_id` references `users` if channels not implemented)
-* index on `channel_id`
+* `uploader_id` references `users` 
+* index on `uploader_id`
 
 ## `likes`
 |column name|data type|details|
