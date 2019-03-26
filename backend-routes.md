@@ -19,7 +19,6 @@
 * `POST /api/videos/:video_id/likes` - like/dislike a video
 * `DELETE /api/videos/:video_id/likes` - remove like/dislike from a video
 ### `comments`
-* `GET /api/videos/:video_id/comments` - returns video comments
 * `POST /api/videos/:video_id/comments` - adds a comment to video
 * `PATCH /api/comments/:id` - edit a comment
 * `DELETE /api/comments/:id` - delete a comment
