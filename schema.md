@@ -48,12 +48,15 @@
 |`body`|string|not null|
 |`author_id`|integer|not null, indexed, foreign key|
 |`video_id`|integer|not null, indexed, foreign key|
+|`parent_comment_id`|integer|optional, indexed, foreign key|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 * `author_id` references `users`
 * `video_id` references `videos`
+* `parent_comment_id` references `comments`
 * index on `author_id`
 * index on `video_id`
+* index on `parent_comment_id`
 
 # Bonus Features
 ## `views`
