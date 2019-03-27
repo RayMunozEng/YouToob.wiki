@@ -9,7 +9,10 @@ Youtoob is a Youtube clone that allows users to upload videos, search for video 
 * Video upload, commenting, and liking will be unusable unless logged in
 
 ### 3. Video upload and playback (3/30/2019, 2 days)
-* Videos can be uploaded by users 
+* Videos hosted on AWS
+* Videos can be uploaded by user
+* Video can be deleted by user who uploaded
+* Video title and description can be edited by user
 * Videos can be played back without logging in
 
 ### 4. Comments (4/1/2019, 2 days)
